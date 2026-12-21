@@ -1,0 +1,104 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.5rem;
+  --background: #070a09;
+  --foreground: #e9efe6;
+  --card: #0e1311;
+  --card-foreground: #e9efe6;
+  --popover: #0e1311;
+  --popover-foreground: #e9efe6;
+  --primary: #d8ff61;
+  --primary-foreground: #0b0d0c;
+  --secondary: #141c17;
+  --secondary-foreground: #e9efe6;
+  --muted: #141c17;
+  --muted-foreground: #8b9a8f;
+  --accent: #17231c;
+  --accent-foreground: #d8ff61;
+  --destructive: #ff5a5a;
+  --destructive-foreground: #ffffff;
+  --border: #223027;
+  --input: #223027;
+  --ring: #d8ff61;
+}
+
+.dark {
+  --background: #070a09;
+  --foreground: #e9efe6;
+  --card: #0e1311;
+  --card-foreground: #e9efe6;
+  --popover: #0e1311;
+  --popover-foreground: #e9efe6;
+  --primary: #d8ff61;
+  --primary-foreground: #0b0d0c;
+  --secondary: #141c17;
+  --secondary-foreground: #e9efe6;
+  --muted: #141c17;
+  --muted-foreground: #8b9a8f;
+  --accent: #17231c;
+  --accent-foreground: #d8ff61;
+  --destructive: #ff5a5a;
+  --destructive-foreground: #ffffff;
+  --border: #223027;
+  --input: #223027;
+  --ring: #d8ff61;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-acid: #d8ff61;
+  --color-ink: #070a09;
+  --color-panel: #0e1311;
+  --color-line: #223027;
+  --color-muted-ink: #8b9a8f;
+
+  --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
