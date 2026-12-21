@@ -5,7 +5,7 @@ export type CaseStudy = {
   role: string
   summary: string
   tags: string[]
-  accent?: 'acid' | 'cyan'
+  accent?: 'acid' | 'cyan' | 'magenta'
 }
 
 export type StackGroup = {
@@ -49,7 +49,7 @@ export const caseStudies: CaseStudy[] = [
     summary:
       'Architected a real-time cybersecurity SPA with WebSocket data feeds, interactive graph visualizations and complex filtering across large datasets. Raised code quality through ESLint, Vitest and structured reviews.',
     tags: ['REAL_TIME', 'WEBSOCKETS', 'GRAPHQL', 'VITEST'],
-    accent: 'cyan',
+    accent: 'magenta',
   },
   {
     id: '03',

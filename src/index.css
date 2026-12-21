@@ -4,47 +4,47 @@
 
 :root {
   --radius: 0.5rem;
-  --background: #070a09;
-  --foreground: #e9efe6;
-  --card: #0e1311;
-  --card-foreground: #e9efe6;
-  --popover: #0e1311;
-  --popover-foreground: #e9efe6;
-  --primary: #d8ff61;
-  --primary-foreground: #0b0d0c;
-  --secondary: #141c17;
-  --secondary-foreground: #e9efe6;
-  --muted: #141c17;
-  --muted-foreground: #8b9a8f;
-  --accent: #17231c;
-  --accent-foreground: #d8ff61;
-  --destructive: #ff5a5a;
+  --background: #07060f;
+  --foreground: #e9f6ff;
+  --card: #0b0a16;
+  --card-foreground: #e9f6ff;
+  --popover: #0b0a16;
+  --popover-foreground: #e9f6ff;
+  --primary: #00f0ff;
+  --primary-foreground: #07060f;
+  --secondary: #11101f;
+  --secondary-foreground: #e9f6ff;
+  --muted: #11101f;
+  --muted-foreground: #8a83a8;
+  --accent: #171426;
+  --accent-foreground: #00f0ff;
+  --destructive: #ff4d6d;
   --destructive-foreground: #ffffff;
-  --border: #223027;
-  --input: #223027;
-  --ring: #d8ff61;
+  --border: #14313e;
+  --input: #14313e;
+  --ring: #00f0ff;
 }
 
 .dark {
-  --background: #070a09;
-  --foreground: #e9efe6;
-  --card: #0e1311;
-  --card-foreground: #e9efe6;
-  --popover: #0e1311;
-  --popover-foreground: #e9efe6;
-  --primary: #d8ff61;
-  --primary-foreground: #0b0d0c;
-  --secondary: #141c17;
-  --secondary-foreground: #e9efe6;
-  --muted: #141c17;
-  --muted-foreground: #8b9a8f;
-  --accent: #17231c;
-  --accent-foreground: #d8ff61;
-  --destructive: #ff5a5a;
+  --background: #07060f;
+  --foreground: #e9f6ff;
+  --card: #0b0a16;
+  --card-foreground: #e9f6ff;
+  --popover: #0b0a16;
+  --popover-foreground: #e9f6ff;
+  --primary: #00f0ff;
+  --primary-foreground: #07060f;
+  --secondary: #11101f;
+  --secondary-foreground: #e9f6ff;
+  --muted: #11101f;
+  --muted-foreground: #8a83a8;
+  --accent: #171426;
+  --accent-foreground: #00f0ff;
+  --destructive: #ff4d6d;
   --destructive-foreground: #ffffff;
-  --border: #223027;
-  --input: #223027;
-  --ring: #d8ff61;
+  --border: #14313e;
+  --input: #14313e;
+  --ring: #00f0ff;
 }
 
 @theme inline {
@@ -68,11 +68,15 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  --color-acid: #d8ff61;
-  --color-ink: #070a09;
-  --color-panel: #0e1311;
-  --color-line: #223027;
-  --color-muted-ink: #8b9a8f;
+  --color-acid: #f7ff58;
+  --color-ink: #07060f;
+  --color-panel: #0b0a16;
+  --color-line: #14313e;
+  --color-muted-ink: #9c96b8;
+
+  --color-neon-cyan: #00f0ff;
+  --color-neon-magenta: #ff2bd6;
+  --color-neon-lime: #f7ff58;
 
   --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, monospace;

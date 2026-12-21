@@ -3,11 +3,11 @@ import { roles, stackGroups } from '@/features/home/data/profile'
 export function StackSection() {
   return (
     <section id="stack" className="border-b border-line">
-      <div className="mx-auto grid max-w-[1240px] gap-12 px-5 py-16 sm:px-8 md:py-20 lg:grid-cols-2">
+      <div className="grid gap-12 py-14 md:py-16 lg:grid-cols-2 lg:gap-12">
         <div>
-          <div className="mb-4 flex items-center gap-4 font-mono text-xs tracking-[0.14em] text-cyan-300 uppercase">
+          <div className="mb-4 flex items-center gap-4 font-mono text-[11px] tracking-[0.14em] text-neon-magenta uppercase">
             <span>stack --list</span>
-            <span className="h-px flex-1 bg-line" />
+            <span className="h-px flex-1 bg-gradient-to-r from-neon-magenta/45 to-transparent" />
           </div>
 
           <dl>
@@ -16,7 +16,9 @@ export function StackSection() {
                 key={group.label}
                 className="grid gap-2 border-b border-line py-3 font-mono text-[13px] sm:grid-cols-[118px_1fr] sm:gap-4"
               >
-                <dt className="text-[11px] tracking-wide text-acid uppercase">{group.label}</dt>
+                <dt className="text-[11px] tracking-wide text-neon-magenta uppercase">
+                  {group.label}
+                </dt>
                 <dd className="leading-[1.7] text-muted-ink">{group.items}</dd>
               </div>
             ))}
@@ -24,9 +26,9 @@ export function StackSection() {
         </div>
 
         <div id="about">
-          <div className="mb-4 flex items-center gap-4 font-mono text-xs tracking-[0.14em] text-cyan-300 uppercase">
+          <div className="mb-4 flex items-center gap-4 font-mono text-[11px] tracking-[0.14em] text-neon-magenta uppercase">
             <span>execution_log</span>
-            <span className="h-px flex-1 bg-line" />
+            <span className="h-px flex-1 bg-gradient-to-r from-neon-magenta/45 to-transparent" />
           </div>
 
           <div>

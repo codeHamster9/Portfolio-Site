@@ -1,24 +1,34 @@
 import { Outlet } from 'react-router-dom'
 
-import { SiteHeader } from '@/components/layout/SiteHeader'
+import { SiteRail } from '@/components/layout/SiteRail'
 
 export function SiteLayout() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
-      <a
-        href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
-      >
-        Skip to content
-      </a>
-      <SiteHeader />
-      <main id="main-content">
-        <Outlet />
-      </main>
-      <footer className="mx-auto flex max-w-[1240px] flex-col gap-2 px-5 py-8 font-mono text-[11px] text-muted-ink sm:flex-row sm:items-center sm:justify-between sm:px-8">
-        <span>© 2026 Idan Sagi · built with React + Vite + Tailwind</span>
-        <span className="text-muted-ink/70">// end of file</span>
-      </footer>
+    <div className="relative min-h-screen bg-background text-foreground">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 z-0 bg-[radial-gradient(circle_at_78%_18%,rgba(255,43,214,0.16),transparent_36%),radial-gradient(circle_at_18%_82%,rgba(0,240,255,0.1),transparent_40%)]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 z-[1] opacity-60 mix-blend-overlay [background:repeating-linear-gradient(0deg,rgba(255,255,255,0.025)_0_1px,transparent_1px_4px)]"
+      />
+
+      <div className="relative z-10 lg:grid lg:min-h-screen lg:grid-cols-[280px_1fr]">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
+        >
+          Skip to content
+        </a>
+        <SiteRail />
+        <main
+          id="main-content"
+          className="w-full max-w-[1240px] px-5 pb-20 sm:px-8 lg:px-[50px] lg:pb-24"
+        >
+          <Outlet />
+        </main>
+      </div>
     </div>
   )
 }
