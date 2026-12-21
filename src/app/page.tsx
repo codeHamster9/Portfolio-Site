@@ -6,7 +6,7 @@ import { Hero } from '@/features/home/components/Hero'
 import { StackSection } from '@/features/home/components/StackSection'
 import { profile } from '@/features/home/data/profile'
 
-export function HomePage() {
+export default function HomePage() {
   return (
     <>
       <Hero />
