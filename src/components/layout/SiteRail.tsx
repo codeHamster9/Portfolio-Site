@@ -32,11 +32,13 @@ export function SiteRail() {
             className="flex items-center gap-2.5 font-sans text-xl font-bold tracking-[-0.03em] text-neon-cyan [text-shadow:0_0_16px_rgba(0,240,255,0.55)]"
           >
             <span className="mb-0.5 inline-block size-2 animate-pulse bg-neon-lime shadow-[0_0_12px_#f7ff58]" />
-            idan
-            <span className="text-neon-magenta [text-shadow:0_0_16px_rgba(255,43,214,0.55)]">
-              //
+            <span>
+              idan
+              <span className="text-neon-magenta [text-shadow:0_0_16px_rgba(255,43,214,0.55)]">
+                //
+              </span>
+              sagi
             </span>
-            sagi
           </a>
           <p className="mt-2 font-mono text-[11.5px] leading-[1.7] text-muted-ink">
             SENIOR FULLSTACK / FRONTEND ENGINEER
