@@ -4,9 +4,8 @@ Personal portfolio for **Idan Sagi** — Senior Fullstack / Frontend Engineer.
 
 ## Stack
 
-- **React 19 + TypeScript + Vite 8**
-- **Tailwind CSS 4** + **shadcn/ui**-style primitives (Radix Slot, CVA)
-- **React Router 7** (client-side routing)
+- **Next.js 16 (App Router) + React 19 + TypeScript**
+- **Tailwind CSS 4** (PostCSS) + **shadcn/ui**-style primitives (Radix Slot, CVA)
 - **TanStack Query**, **Zustand**, **React Hook Form + Zod**, **date-fns**
 - **Vitest + Testing Library** (unit), **Playwright** (E2E)
 - **ESLint + Prettier**, **Husky + lint-staged**, **Commitizen**
@@ -18,8 +17,9 @@ Run everything with **pnpm**:
 
 ```bash
 pnpm install
-pnpm dev          # start dev server
-pnpm build        # typecheck + production build
+pnpm dev          # Next dev server on http://localhost:3001
+pnpm build        # production build (static-prerendered routes)
+pnpm start        # serve production build on port 3001
 pnpm lint         # eslint
 pnpm format       # prettier --write
 pnpm format:check # prettier --check
@@ -33,16 +33,20 @@ pnpm commit       # commitizen conventional commit prompt
 
 ```text
 src/
-├── app/                  # router setup
+├── app/                  # Next.js App Router
+│   ├── layout.tsx        # fonts, metadata, providers, site shell
+│   ├── page.tsx          # home page
+│   ├── not-found.tsx     # 404
+│   ├── globals.css       # Tailwind + design tokens
+│   └── icon.svg          # site icon
 ├── components/
-│   ├── layout/           # site shell, header
+│   ├── layout/           # SiteLayout, SiteRail
 │   └── ui/               # shadcn/ui primitives
 ├── features/
 │   └── home/
 │       ├── components/   # Hero, CaseStudyList, StackSection
 │       └── data/         # profile, case studies, stack, roles
-├── pages/                # route pages
-├── providers/            # app providers (TanStack Query)
+├── providers/            # AppProviders (TanStack Query)
 ├── store/                # Zustand client state
 ├── lib/                  # utils (cn)
 └── test/                 # Vitest setup
@@ -52,5 +56,7 @@ e2e/                      # Playwright specs
 ## Notes
 
 - Path alias: `@/` → `src/`.
-- Design tokens live in `src/index.css` under `@theme inline` (`--color-acid`, `--color-line`, `--color-panel`, etc.).
-- The current home page implements the dark **workbench** direction from the layout prototype.
+- The home page is statically prerendered at build time (`○ /`).
+- Design tokens live in `src/app/globals.css` under `@theme inline` (`--color-neon-cyan`, `--color-neon-magenta`, `--color-neon-lime`, `--color-line`, etc.).
+- Current design implements the dark **terminal workbench** direction (prototype D).
+- Next.js may regenerate `AGENTS.md` / `next-env.d.ts`; `next-env.d.ts` is gitignored, `AGENTS.md` is kept clean in the tree.

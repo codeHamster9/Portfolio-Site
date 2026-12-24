@@ -8,6 +8,8 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+.next
+out
 dist
 dist-ssr
 coverage
@@ -28,5 +30,9 @@ test-results
 *.njsproj
 *.sln
 *.sw?
+
+# Next.js generated types
+next-env.d.ts
+.playwright-mcp
 *.sst
 .next

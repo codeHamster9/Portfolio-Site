@@ -1,8 +1,8 @@
-import { Outlet } from 'react-router-dom'
+import type { ReactNode } from 'react'
 
 import { SiteRail } from '@/components/layout/SiteRail'
 
-export function SiteLayout() {
+export function SiteLayout({ children }: { children: ReactNode }) {
   return (
     <div className="relative min-h-screen bg-background text-foreground">
       <div
@@ -26,7 +26,7 @@ export function SiteLayout() {
           id="main-content"
           className="w-full max-w-[1240px] px-5 pb-20 sm:px-8 lg:px-[50px] lg:pb-24"
         >
-          <Outlet />
+          {children}
         </main>
       </div>
     </div>
